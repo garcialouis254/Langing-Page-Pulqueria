@@ -1,0 +1,498 @@
+
+/* =================================
+   CONFIGURACIÓN GENERAL
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Josefin Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+
+/* =================================
+   PORTADA PRINCIPAL
+   Proporción original: 1645 x 920
+================================= */
+
+.portada {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1645 / 920;
+    overflow: hidden;
+
+    background: linear-gradient(
+        to bottom,
+        #202749 0%,
+        #40536e 48%,
+        #89aebe 100%
+    );
+}
+
+
+/* =================================
+   LUNA
+================================= */
+
+.luna {
+    position: absolute;
+
+    width: 5.47%;
+    height: auto;
+
+    top: 5.5%;
+    left: 5.1%;
+
+    z-index: 3;
+}
+
+
+/* =================================
+   TEXTO DESCRIPTIVO
+================================= */
+
+.informacion {
+    position: absolute;
+
+    top: 23%;
+    left: 5.1%;
+
+    width: 58%;
+
+    z-index: 5;
+}
+
+.informacion p {
+    color: #ffffff;
+
+    font-size: 1.76vw;
+    font-weight: 300;
+
+    line-height: 1.22;
+    letter-spacing: 0.2px;
+}
+
+
+/* =================================
+   BOTÓN EXPLORAR
+================================= */
+
+.boton-explorar {
+    position: absolute;
+
+    top: 52.5%;
+    left: 5.1%;
+
+    width: 26.6%;
+    height: 12.1%;
+
+    background-color: #b7e2d5;
+    color: #000000;
+
+    border-radius: 100px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: Arial, sans-serif;
+    font-size: 2.92vw;
+    font-weight: bold;
+
+    text-decoration: none;
+
+    z-index: 6;
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.boton-explorar:hover {
+    background-color: #d0f1e7;
+    transform: scale(1.04);
+}
+
+
+/* =================================
+   MAGUEYES
+================================= */
+
+.maguey {
+    position: absolute;
+    height: auto;
+
+    z-index: 2;
+}
+
+.maguey-izquierdo {
+    width: 16.4%;
+
+    left: 3%;
+    bottom: 0;
+}
+
+.maguey-derecho {
+    width: 11.55%;
+
+    right: -0.6%;
+    bottom: 38%;
+
+    transform: scaleX(-1);
+}
+
+
+/* =================================
+   CONEJO ROSA
+================================= */
+
+.conejo {
+    position: absolute;
+
+    width: 14.9%;
+    height: auto;
+
+    right: 17.5%;
+    top: 27%;
+
+    z-index: 3;
+}
+
+
+/* =================================
+   MONTAÑA CAFÉ
+================================= */
+
+.montana {
+    position: absolute;
+
+    width: 100%;
+    height: auto;
+
+    left: 0;
+    bottom: 0;
+
+    z-index: 4;
+}
+
+
+/* =================================
+   TÍTULO PRINCIPAL
+================================= */
+
+.titulo {
+    position: absolute;
+
+    right: 2.5%;
+    bottom: 7%;
+
+    color: #ffffff;
+
+    font-size: 7.6vw;
+    font-weight: 400;
+
+    line-height: 1.04;
+    letter-spacing: 1px;
+
+    text-align: right;
+
+    z-index: 5;
+}
+
+
+/* =================================
+   SEGUNDA SECCIÓN
+================================= */
+
+.destino {
+    position: relative;
+    overflow: hidden;
+
+    min-height: 700px;
+    padding: 100px 8%;
+
+    background: linear-gradient(
+        135deg,
+        #f4e8d5 0%,
+        #e7cba8 55%,
+        #d7ad83 100%
+    );
+
+    color: #563a2e;
+    text-align: center;
+}
+
+.destino-contenido {
+    position: relative;
+    max-width: 1150px;
+    margin: auto;
+    z-index: 2;
+}
+
+.destino-etiqueta {
+    display: inline-block;
+
+    color: #8b573d;
+    font-size: 17px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+
+    margin-bottom: 20px;
+}
+
+.destino h2 {
+    font-size: 55px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.destino-intro {
+    max-width: 850px;
+    margin: 0 auto 55px;
+
+    font-size: 22px;
+    line-height: 1.6;
+    font-weight: 300;
+}
+
+
+/* TARJETAS INFORMATIVAS */
+
+.tarjetas {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+
+    margin-top: 40px;
+}
+
+.tarjeta {
+    padding: 40px 25px;
+
+    background-color: rgba(255, 255, 255, 0.55);
+
+    border: 1px solid rgba(105, 65, 43, 0.15);
+    border-radius: 18px;
+
+    transition: transform 0.3s ease,
+                background-color 0.3s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+    background-color: rgba(255, 255, 255, 0.85);
+}
+
+.tarjeta .numero {
+    display: block;
+
+    color: #a76b4a;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.tarjeta h3 {
+    font-size: 25px;
+    font-weight: 500;
+
+    margin-bottom: 15px;
+}
+
+.tarjeta p {
+    font-size: 17px;
+    line-height: 1.5;
+    font-weight: 300;
+}
+
+
+/* FRASE FINAL */
+
+.frase-final {
+    margin-top: 75px;
+
+    font-size: 25px;
+    font-weight: 400;
+    font-style: italic;
+
+    color: #754b36;
+}
+
+
+/* DECORACIÓN DE FONDO */
+
+.destino::before {
+    content: "";
+
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    top: -130px;
+    left: -120px;
+
+    border-radius: 50%;
+
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.destino::after {
+    content: "";
+
+    position: absolute;
+
+    width: 450px;
+    height: 450px;
+
+    right: -200px;
+    bottom: -180px;
+
+    border-radius: 50%;
+
+    background-color: rgba(139, 87, 61, 0.10);
+}
+
+
+/* VOLVER AL INICIO */
+
+.volver-inicio {
+    display: inline-block;
+
+    margin-top: 35px;
+
+    color: #754b36;
+    text-decoration: none;
+
+    font-size: 18px;
+    border-bottom: 1px solid #754b36;
+
+    padding-bottom: 5px;
+}
+
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 1000px) {
+
+    .informacion p {
+        font-size: 2.15vw;
+    }
+
+    .titulo {
+        font-size: 7.6vw;
+    }
+
+    .destino {
+        padding: 80px 5%;
+    }
+
+    .destino h2 {
+        font-size: 43px;
+    }
+
+    .tarjetas {
+        gap: 15px;
+    }
+
+    .tarjeta {
+        padding: 30px 15px;
+    }
+}
+
+
+/* =================================
+   CELULARES
+================================= */
+
+@media (max-width: 600px) {
+
+    .portada {
+        aspect-ratio: auto;
+        height: 850px;
+    }
+
+    .luna {
+        width: 65px;
+        top: 4%;
+        left: 7%;
+    }
+
+    .informacion {
+        top: 17%;
+        left: 7%;
+        width: 86%;
+    }
+
+    .informacion p {
+        font-size: 17px;
+        line-height: 1.3;
+    }
+
+    .boton-explorar {
+        top: 47%;
+        left: 7%;
+
+        width: 220px;
+        height: 65px;
+
+        font-size: 27px;
+    }
+
+    .conejo {
+        width: 145px;
+        right: 10%;
+        top: 53%;
+    }
+
+    .maguey-izquierdo {
+        width: 145px;
+        left: -5px;
+    }
+
+    .maguey-derecho {
+        width: 110px;
+        bottom: 32%;
+    }
+
+    .titulo {
+        right: 5%;
+        bottom: 6%;
+        font-size: 57px;
+    }
+
+    .destino {
+        padding: 75px 7%;
+    }
+
+    .destino h2 {
+        font-size: 35px;
+    }
+
+    .destino-intro {
+        font-size: 18px;
+    }
+
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .tarjeta {
+        padding: 30px 25px;
+    }
+
+    .frase-final {
+        font-size: 21px;
+    }
+}
